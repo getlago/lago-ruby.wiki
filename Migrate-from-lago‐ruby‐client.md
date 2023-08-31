@@ -70,8 +70,14 @@ api_instance = LagoAPI::EventsApi.new(client)
 # Init the event payload
 event_input = LagoAPI::EventInput.new(
   event: LagoAPI::EventInputEvent.new(
-    transaction_id: 'transaction_1234567890'
-    code: 'storage'
+    transaction_id: "transaction_1234567890",
+    external_customer_id: "__CUSTOMER_ID__",
+    external_subscription_id: "__SUBSCRIPTION_ID__",
+    code: "__BILLABLE_METRIC_CODE__",
+    timestamp: Time.now.to_i,
+    properties: {
+      custom_field: 12
+    }
   )
 )
 
