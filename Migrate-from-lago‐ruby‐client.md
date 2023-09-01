@@ -75,7 +75,7 @@ event_input = LagoAPI::EventInput.new(
     external_subscription_id: "__SUBSCRIPTION_ID__",
     code: "__BILLABLE_METRIC_CODE__",
     timestamp: Time.now.to_i,
-    properties: LagoAPI::EventBatchInputEventProperties.new(custom_field: 12)
+    properties: { custom_field: 12 }
   )
 )
 
